@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de operaciones</title>
+    <link rel="stylesheet" href="/Calculadora de operaciones/css/style.css">
+</head>
+<body>
+    <div class="contenedor">
+        <h1>Calculadora de operaciones</h1>
+        <p>Esta es una calculadora básica para realizar operaciones matemáticas.</p>
+        <form id="formOperaciones">
+            <fieldset>
+                <legend><strong>Suma y Multiplicación de 4 valores</strong></legend>
+                 <input type="number" id="a" placeholder="VALOR A" required><br><br>
+                <input type="number" id="b" placeholder="VALOR B" required><br><br>
+                <input type="number" id="c" placeholder="VALOR C" required><br><br>
+                <input type="number" id="d" placeholder="VALOR D" required><br><br>
+             </fieldset>
+
+             <fieldset>
+                <legend><strong>Resta y division de dos valores</strong></legend>
+                <input type="number" id="x" placeholder="VALOR X" required><br><br>
+                <input type="number" id="y" placeholder="VALOR Y" required><br><br>
+             </fieldset>
+             <button type="submit">Calcular</button>
+        </form>
+
+        <div id="resultado"></div>
+
+    </div>
+
+    <script src="/Calculadora de operaciones/js/script.js"></script>
+    
+</body>
+</html>

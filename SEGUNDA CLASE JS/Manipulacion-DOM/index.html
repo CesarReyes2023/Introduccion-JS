@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   
+</head>
+<body>
+    <h1 id="tituloPrincipal">!Hola Mundo!</h1>
+    <p id="parrafoInfo"> este es un parrafo de informacion</p>
+
+    <script>
+        //1. obtener el elemento por su id
+
+        let titulo = document.getElementById("tituloPrincipal");
+        let parrafo = document.getElementById("parrafoInfo");
+
+        //2. manipular el elemnto 
+        // cambiar el texto del encabezado
+
+        titulo.innerHTML = 'Nuevo Titulo';
+        parrafo.innerHTML = 'Este es un nuevo parrafo de informacion modificado desde JavaScript';
+
+        // cambiar el color del texto del parrafo
+        parrafo.style.color = 'blue';
+        parrafo.style.fontSize = '20px';
+
+        //3. Verificar en la consola (opcional)
+
+        console.log(titulo); // muestra el elemnto h1
+        console.log(parrafo.innerHTML); // muestra el elemento p
+
+    </script>
+</body>
+</html>

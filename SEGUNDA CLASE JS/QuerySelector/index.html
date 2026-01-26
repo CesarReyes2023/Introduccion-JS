@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo QuerySelector</title>
+    <style>
+
+        /*Estilo css para demostrar cambios */
+        .resaltado {
+            background-color: yellow;
+            font-weight: bold;
+        }
+
+        .parrafo{
+            color: rgb(156, 26, 126);
+            font-weight: bold;
+
+        }
+
+    </style>
+
+</head>
+<body>
+    <h1 id="titulo"> Hola mundo</h1>
+    <p class="parrafo"> Este es un parrafo de Ejemplo</p>
+    <p class="parrafo"> Otro parrafo para demostrar la seleccion</p>
+    <p class="parrafo"> Uso de querySelector</p>
+    <p class="parrafo"> En este ejemplo de determina los cambios de titulo</p>
+    <p class="parrafo"> Veras el cambio</p>
+    
+    <button id="miBoton"> haz clic</button>
+
+    <script>
+        // 1. Seleccionar por id ( elmas especifico)
+        const titulo = document.querySelector('#titulo');
+        console.log(titulo.textContent); // Muestra: Hola mundo
+        // 2. Seleccionar por clase ( el primer elemento que encuentra)
+        const primerParrafo = document.querySelector('.parrafo');
+        console.log(primerParrafo.textContent); // Muestra: Este es un parrafo de Ejemplo
+        // 3. seleccionar por etiqueta
+        const primerBoton = document.querySelector('button');
+        console.log(primerBoton.textContent); // Muestra: haz clic
+
+        // 4. Combinancion de selectores  ( p dentro de body con clase)
+        const parrafoAnidado = document.querySelector('body .parrafo');
+        console.log(parrafoAnidado.textContent); // Muestra: Este es un par
+
+        // 5. Manipulacion: cambiar texto y añadir clase al hacer clic en el boton
+        const boton = document.querySelector('#miBoton');
+        boton.addEventListener('click', function() {
+            titulo.textContent = 'Titulo Modificado con QuerySelector'; // Cambia el texto modificado
+            titulo.classList.add('resaltado'); // añade la clase css
+        });
+        </script>
+</body>
+</html>

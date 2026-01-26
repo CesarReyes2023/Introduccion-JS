@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo createElement</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            
+        }
+
+        .contenedor-dinamico {
+            border: 1px solid #ccc;
+            padding: 10px;
+            margin-top: 20px;
+
+        }
+
+        .nuevo-parrafo{
+            color: blue;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>Uso de document.createElement</h1>
+
+    <div id="contenedorPrincipal">
+        <!-- aqui se insertarn los elementos dinamicamente-->
+
+
+    </div>
+
+    <script>
+        // 1 selecionar el contenedor donde añadiremos el nuevo elementos
+
+        const contenedorPrincipal = document.getElementById('contenedorPrincipal');
+
+        // 2. crea un nuevo elemento en el parrafo <p>
+
+            const nuevoParrafo = document.createElement('p');
+
+            // 3. crear un nodo de texto para el contenido
+
+            const textoParrafo = document.createTextNode('Este es un parrafo creado dinamicamente usando createElement y createTextNode.');
+
+            // 4. Añade el nodo de texto omo hijo del elemento <p>
+            nuevoParrafo.appendChild(textoParrafo);
+
+            // 5. Añade atributos y estilos al elemento <p>
+
+                nuevoParrafo.id = 'parrafoDinamico';
+                nuevoParrafo.classList.add('nuevo-parrafo'); // añade una clase css
+                nuevoParrafo.style.backgroundColor = '#e0f7fa'; // añade un estilo en linea
+
+                // 6. Añade el elemento <p> al contenedor principal
+                contenedorPrincipal.appendChild(nuevoParrafo);
+
+                // Ejemplo adicional : crear un boton
+
+                const nuevoBoton = document.createElement('button');
+                nuevoBoton.textContent = 'Haz clic aquí';
+                nuevoBoton.onclick = function() {
+                    alert('¡Botón creado dinámicamente ha sido clickeado!');
+
+                    // Opcional Remover el párrafo dinámico al hacer clic en el botón
+                    // contenedorPrincipal.removeChild(nuevoParrafo);
+                };
+
+                contenedorPrincipal.appendChild(nuevoBoton);
+
+    </script>
+    
+</body>
+</html>
