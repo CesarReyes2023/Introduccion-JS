@@ -37,7 +37,6 @@ form fieldset {
     margin-bottom: 20px;
     padding: 15px 20px;
     border-radius: 8px;
-    text-align: center;
 
 }
 
@@ -46,7 +45,6 @@ form legend {
     color: #6a1b9a;
     margin-bottom: 10px;
     display: block;
-    text-align: center;
 }
 
 input[type="number"] {

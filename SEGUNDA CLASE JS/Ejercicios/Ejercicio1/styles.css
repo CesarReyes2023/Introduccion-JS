@@ -1,0 +1,125 @@
+/*
+variables globales*/
+
+ :root {
+    
+    --primary: #2563eb;
+    --primary-dark: #1e40af;
+    --bg: #f1f5f9;
+    --card: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+
+ }
+
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;;
+    font-family: "inter", system-ui, sans-serif, 
+ }
+
+ /* se mandan a llamar las seciones de la tabla*/
+
+ .table-section {
+    display: flex;
+    justify-content: center;
+    overflow-x: auto;
+ }
+
+ .table {
+    width: 100px;
+    max-width: 800px;
+    border-collapse: collapse;
+    
+    
+
+ }
+
+ 
+ /* encabezados*/
+
+ header {
+    text-align: center;
+    margin-bottom: 35px;
+ }
+
+ thead th {
+    background-color: var(--primary);
+    color: black;
+    padding: 30px;
+    text-align: center;
+    font-weight: 600;
+
+
+ }
+
+ header h1 {
+    font-size: 2rem;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+ }
+
+ .subtitle {
+    color: var(--muted);
+    font-size: 0.95rem;
+
+ }
+
+ .container {
+    width: 100%;
+    max-width: 960px;
+    background-color: var(--card);
+    padding: 40px;
+    border-radius: 16px ;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.08);
+
+    
+ }
+
+ /*body*/
+
+ body {
+    background-color: var(--bg);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text);
+ }
+
+ tbody td {
+    padding: 30px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text);
+}
+
+/*interaciones*/
+
+tbody tr {
+    transition: background-color 0.2s ease;
+
+}
+
+tbody tr :hover {
+    background-color: #eff6ff;
+}
+
+
+@media (max-width:768px) {
+    body {
+        padding: 20px;
+    }
+
+    .container {
+        padding: 25px;
+
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+}
+
