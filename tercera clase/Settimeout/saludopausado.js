@@ -21,3 +21,5 @@ setTimeout(() => {
 
 // si quieres detener el timeout antes de que se ejecute:
 // clearTimeout(miTimeout);
+
+

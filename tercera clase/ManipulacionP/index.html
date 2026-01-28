@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>1.-Lorem ipsum dolor sit amet, consectetur adipisicing elit. Expedita rem ducimus cumque, dolorem doloribus facere vero culpa maiores soluta nam esse temporibus fugiat quisquam voluptas quae quia beatae officia ratione.</p>
+    <p>2. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aspernatur minima, sunt dolores quidem labore tenetur rem, placeat maxime blanditiis doloremque, animi aliquam veniam assumenda atque necessitatibus dolorum iusto fugit nihil.</p>
+    <p> 3. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eaque, deserunt sunt hic accusantium suscipit quam modi illum ad corporis! Repudiandae vel sunt eligendi aliquid ipsa eos amet adipisci. Officiis, iure!</p>
+    <p>4. Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum dolorum quos labore fugit culpa tempore aspernatur, enim aut doloribus odio odit aliquam nihil, earum cumque explicabo quasi pariatur doloremque? Officiis.</p>
+    <p>5. Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci dignissimos nam illum nostrum pariatur asperiores culpa tempora a reprehenderit, doloribus eveniet nesciunt, commodi, sequi nemo ipsum! Sapiente alias ratione aut.</p>
+    <script> // que en tercer parrafo haya un enlace con el tecto " + info" creado con js y que el enlace  a https://francescricart.com
+
+    var zParrafos = document.querySelectorAll("p") // arrray en modo parrafo;
+    var zBody = document.querySelectorAll("body") [0]
+
+    //eliminar segundo parrafo
+    zBody.removeChild(zParrafos[1]);
+
+    //consultando de nuevo porque cambio el dom
+    zParrafonuevo = document.querySelectorAll("p")
+
+    // inserta un parrafo de color rojo entre el tercer y el cuarto parrafos
+    
+    var zParrafoNuevo = document.createElement("p");
+    zParrafoNuevo.innerHTML ="nuevo texto con javascript";
+    zParrafoNuevo.style.color="red"
+
+    zBody.insertBefore(zParrafoNuevo , zParrafos[2]);
+
+    var zEnlace = document.createElement("a");
+    zEnlace.href="https://francescricart.com";
+    zEnlace.innerHTML ="+ info";
+    zParrafos[1].appendChild(zEnlace);
+    
+    </script>
+</body>
+</html>
